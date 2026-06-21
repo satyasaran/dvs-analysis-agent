@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Your research data (don't commit unless you want it public)
+deeponet_experiments.pkl
+*.pkl
+
+# Generated reports
+dvs_report.pdf
+*.pdf
+
+# macOS
+.DS_Store
